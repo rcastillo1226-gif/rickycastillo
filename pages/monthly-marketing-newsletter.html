@@ -103,6 +103,18 @@
     .back { padding-bottom: 56px; }
     .back a { display: inline-flex; align-items: center; min-height: 44px; font-size: 16px; font-weight: 700; border-bottom: 3px solid #35C2B1; }
 
+
+    /* Footer */
+    .site-footer { border-top: 1px solid #DDDBD4; padding: 48px 0 0; }
+    .footer-inner { display: flex; flex-wrap: wrap; gap: 40px 64px; padding-bottom: 40px; }
+    .footer-brand { flex: 1 1 280px; min-width: 0; }
+    .footer-brand .brand-name { display: block; margin-bottom: 12px; }
+    .footer-brand p { max-width: 320px; font-size: 15px; line-height: 1.55; color: #2F3A4A; }
+    .footer-col { flex: 0 0 auto; min-width: 140px; }
+    .footer-col h3 { margin: 0 0 12px; font-size: 12px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #566174; }
+    .footer-col a { display: flex; align-items: center; min-height: 36px; font-size: 15px; }
+    .footer-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding: 20px 0 28px; border-top: 1px solid #DDDBD4; font-size: 13px; color: #566174; }
+
     /* Mobile */
     @media (max-width: 760px) {
       .wrap { padding: 0 20px; }
@@ -149,6 +161,8 @@
       .result .rule { display: none; }
       .result p { font-size: 16px; }
       .back { padding-bottom: 40px; }
+      .site-footer { padding-top: 36px; }
+      .footer-inner { gap: 28px 40px; padding-bottom: 28px; }
     }
   </style>
 </head>
@@ -271,6 +285,36 @@
       <a href="../index.html#work">← All case studies</a>
     </div>
   </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="brand-name">Ricky Castillo</span>
+          <p>Visual &amp; UX Designer based in Burnaby, BC. Open to remote and Vancouver roles.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Work</h3>
+          <a href="ssm-part1.html">SSM — Part 1</a>
+          <a href="ssm-part2.html">SSM — Part 2 ✦</a>
+          <a href="wayfair.html">Wayfair</a>
+          <a href="monthly-marketing-newsletter.html">Monthly Marketing</a>
+          <a href="edge-of-eternity.html">Edge of Eternity</a>
+        </div>
+        <div class="footer-col">
+          <h3>Connect</h3>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+          <a href="https://www.linkedin.com/in/rickycastillo1" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="../links/Ricky_Castillo_UX_Systems_Designer_General.pdf" target="_blank" download>Resume ↗</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Ricky Castillo. Designed and built from scratch.</p>
+        <p>Burnaby, BC · Available for remote work</p>
+      </div>
+    </div>
+  </footer>
 
   <script>
     (function () {
