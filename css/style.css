@@ -632,3 +632,16 @@ h3 { font-size: 1.1rem; }
   font-family: sans-serif; line-height: 1;
 }
 #cs-lightbox-close:hover { background: rgba(255,255,255,0.15); color: #fff; }
+
+/* About page: path + prose */
+.about-block { padding-top: 48px; border-top: 1px solid var(--border); margin-bottom: 8px; }
+.path { display: flex; flex-direction: column; }
+.path-item { display: grid; grid-template-columns: 170px 1fr; gap: 32px; padding: 20px 0; border-top: 1px solid var(--border); }
+.path-item:first-child { border-top: none; padding-top: 4px; }
+.path-when { font-size: 13px; color: var(--text-muted); padding-top: 3px; }
+.path-title { font-size: 16px; font-weight: 600; margin-bottom: 6px; }
+.path-what p { color: var(--text-muted); line-height: 1.7; font-size: 15px; max-width: 640px; }
+.about-prose { max-width: 680px; }
+@media (max-width: 760px) {
+  .path-item { grid-template-columns: 1fr; gap: 6px; }
+}
