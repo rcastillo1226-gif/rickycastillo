@@ -201,7 +201,7 @@
     .portrait { position: relative; }
     .portrait::before { content: ''; position: absolute; inset: 24px -20px -20px 24px; border-radius: 24px; background: #D5EEE9; z-index: 0; }
     .portrait img { position: relative; z-index: 1; display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center top; border-radius: 20px; box-shadow: 0 24px 50px rgba(14,26,43,0.16); }
-    .work-h { padding-top: 24px; }
+    .work-h { padding-top: 56px; }
     .work-h h2 { font-size: 32px; margin-bottom: 28px; }
     .cards { display: flex; flex-direction: column; gap: 24px; }
     .card { display: grid; grid-template-columns: 440px minmax(0, 1fr); background: #FFFFFF; border: 1px solid #E1DFD8; border-radius: 16px; overflow: hidden; box-shadow: 0 10px 24px rgba(14,26,43,0.06); transition: transform .15s, box-shadow .15s; }
@@ -227,10 +227,39 @@
     .about p { max-width: 760px; font-size: 18px; line-height: 1.6; margin-bottom: 14px; }
     @media (max-width: 980px) { .home-hero { grid-template-columns: 1fr; } .portrait { max-width: 320px; } .card { grid-template-columns: 1fr; } .card .img { min-height: 220px; } }
     @media (max-width: 760px) { .home-hero { padding: 24px 0 40px; gap: 36px; } .home-hero h1 { font-size: 34px; } .home-hero .lede { font-size: 16px; } .hstats { gap: 24px; } .card .body { padding: 22px 20px; } .card h3 { font-size: 22px; } .about { padding: 26px 22px; margin: 48px 0 40px; } .about p { font-size: 16px; } }
+
+    /* Dark hero band */
+    .dark-band { position: relative; background: radial-gradient(900px 500px at 82% 30%, rgba(27,85,229,0.28), transparent 60%), radial-gradient(600px 400px at 8% 95%, rgba(245,166,35,0.10), transparent 60%), #0B1628; color: #FFFFFF; padding-bottom: 28px; border-bottom-left-radius: 36px; border-bottom-right-radius: 36px; overflow: hidden; }
+    .dark-band a { color: #FFFFFF; }
+    .dark-band .brand-name { color: #FFFFFF; }
+    .dark-band .nav a.active { border-bottom-color: #F5A623; }
+    .dark-band .brand-line { background: #F5A623; }
+    .dark-band .nav { color: #FFFFFF; }
+    .dark-band .menu-btn { color: #FFFFFF; }
+    .dark-band .eyebrow { color: #A9B2FF; }
+    .dark-band .eyebrow span { background: #F5A623; }
+    .dark-band .home-hero { padding: 44px 0 56px; }
+    .dark-band h1 { color: #FFFFFF; }
+    .dark-band .home-hero h1 em { color: #F5A623; background: none; }
+    .dark-band .home-hero .lede { color: #B8C3E3; }
+    .dark-band .btn { border-color: rgba(255,255,255,0.35); color: #FFFFFF; }
+    .dark-band .btn.primary { background: #F5A623; border-color: #F5A623; color: #0B1628; }
+    .dark-band .btn.primary:hover { background: #FFC24D; border-color: #FFC24D; color: #0B1628; }
+    .dark-band .btn.ghost:hover { border-color: #FFFFFF; color: #FFFFFF; }
+    .dark-band .hstats span { color: #8A9BC4; }
+    .dark-band .hstats strong { color: #FFFFFF; }
+    .dark-band .portrait::before { background: linear-gradient(135deg, rgba(245,166,35,0.55), rgba(27,85,229,0.55)); }
+    .dark-band .portrait img { box-shadow: 0 28px 70px rgba(0,0,0,0.45); }
+    .dark-band a:hover { color: #F5A623; }
+    .dark-band .btn.primary:hover, .dark-band .btn.ghost:hover { color: inherit; }
+    .dark-band .btn.ghost:hover { color: #FFFFFF; }
+    @media (max-width: 760px) { .dark-band { border-bottom-left-radius: 24px; border-bottom-right-radius: 24px; } .dark-band .nav { background: #0B1628; border-bottom-color: rgba(255,255,255,0.12); } .dark-band .home-hero { padding: 20px 0 36px; } }
   </style>
 </head>
 <body>
 
+
+  <div class="dark-band">
   <div class="wrap">
     <header class="site-header">
       <a href="index.html" class="brand" aria-label="Ricky Castillo, home">
@@ -247,8 +276,6 @@
       </nav>
     </header>
   </div>
-
-  <main>
     <div class="wrap">
       <section class="home-hero">
         <div>
@@ -268,6 +295,11 @@
         <div class="portrait"><img src="images/ricky-castillo-portrait.jpg" alt="Ricky Castillo" /></div>
       </section>
 
+    </div>
+  </div>
+
+  <main>
+    <div class="wrap">
       <section class="work-h" id="work">
         <h2>Case studies</h2>
         <div class="cards">
