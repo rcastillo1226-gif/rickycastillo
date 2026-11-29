@@ -645,3 +645,5 @@ h3 { font-size: 1.1rem; }
 @media (max-width: 760px) {
   .path-item { grid-template-columns: 1fr; gap: 6px; }
 }
+.about-skills--three { grid-template-columns: repeat(3, 1fr); margin-top: 0; }
+@media (max-width: 760px) { .about-skills--three { grid-template-columns: 1fr; } }
