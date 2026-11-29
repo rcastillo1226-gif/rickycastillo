@@ -251,7 +251,7 @@
   </div>
 
   <footer>
-    <svg width="26" height="26" viewBox="0 0 26 26" fill="none"><circle cx="13" cy="13" r="12" stroke="rgba(14,26,43,0.24)" stroke-width="1.5"/><circle cx="13" cy="13" r="6.5" stroke="white" stroke-width="1.5" opacity="0.8"/><circle cx="13" cy="13" r="2.2" fill="white"/></svg>
+    <svg width="26" height="26" viewBox="0 0 26 26" fill="none"><circle cx="13" cy="13" r="12" stroke="rgba(14,26,43,0.24)" stroke-width="1.5"/><circle cx="13" cy="13" r="6.5" stroke="#0E1A2B" stroke-width="1.5" opacity="0.7"/><circle cx="13" cy="13" r="2.2" fill="#0E1A2B"/></svg>
     <span>Constant Contact</span>
   </footer>
 </div>
@@ -273,12 +273,12 @@ function drawArticleImg(canvasId, palette, label) {
   ctx.fillStyle = grad;
   ctx.fillRect(0, 0, w, h);
 
-  ctx.globalAlpha = 0.18;
+  ctx.globalAlpha = 0.3;
   ctx.fillStyle = acc1;
   ctx.beginPath(); ctx.arc(w * 0.15, h * 0.25, h * 0.55, 0, Math.PI * 2); ctx.fill();
   ctx.fillStyle = acc2;
   ctx.beginPath(); ctx.arc(w * 0.82, h * 0.75, h * 0.4, 0, Math.PI * 2); ctx.fill();
-  ctx.globalAlpha = 0.1;
+  ctx.globalAlpha = 0.18;
   ctx.fillStyle = acc1;
   ctx.beginPath(); ctx.arc(w * 0.6, h * 0.2, h * 0.3, 0, Math.PI * 2); ctx.fill();
   ctx.globalAlpha = 1;
@@ -288,8 +288,8 @@ function drawArticleImg(canvasId, palette, label) {
   const tw = ctx.measureText(pill).width;
   const px = 14, rx = 5;
   const bx = 20, by = h - 44, bw = tw + px*2, bh = 26;
-  ctx.fillStyle = 'rgba(255,255,255,0.16)';
-  ctx.strokeStyle = 'rgba(255,255,255,0.35)';
+  ctx.fillStyle = '#0E1A2B';
+  ctx.strokeStyle = '#0E1A2B';
   ctx.lineWidth = 1;
   ctx.beginPath();
   ctx.moveTo(bx+rx, by); ctx.lineTo(bx+bw-rx, by);
@@ -307,9 +307,9 @@ function drawArticleImg(canvasId, palette, label) {
 }
 
 function renderAll() {
-  drawArticleImg('c1', ['#1a3a2a','#0d1f3c','#14925F','#1B55E5'], 'Seasonal');
-  drawArticleImg('c2', ['#1a2a40','#0d1830','#1B55E5','#14925F'], 'Onboarding');
-  drawArticleImg('c3', ['#2a1a10','#1a0d20','#1B55E5','#E5451B'], 'Call Guides');
+  drawArticleImg('c1', ['#E4F3EA','#DDE8FB','#14925F','#1B55E5'], 'Seasonal');
+  drawArticleImg('c2', ['#DEE8FB','#E2F3EC','#1B55E5','#14925F'], 'Onboarding');
+  drawArticleImg('c3', ['#FBE9E2','#E7E5F7','#E5451B','#1B55E5'], 'Call Guides');
 }
 
 // Fire on load (works both standalone and in iframe)
