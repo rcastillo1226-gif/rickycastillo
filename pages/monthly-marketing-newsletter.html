@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/png" href="../images/RC_Favicon_300px.png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Constant Contact: Monthly Marketing & Holiday Planning — Ricky Castillo</title>
+  <meta name="description" content="A monthly infographic I researched, wrote, and designed for Constant Contact's small-business customers, from 2018 to 2023." />
+
+  <!-- Open Graph / social preview -->
+  <meta property="og:type"        content="article" />
+  <meta property="og:url"         content="https://rickycastillo.ca/pages/monthly-marketing-newsletter.html" />
+  <meta property="og:title"       content="Constant Contact: Monthly Marketing & Holiday Planning — Ricky Castillo" />
+  <meta property="og:description" content="A monthly infographic I researched, wrote, and designed for Constant Contact's small-business customers, from 2018 to 2023." />
+  <meta property="og:image"       content="https://rickycastillo.ca/images/og-preview.png" />
+  <meta property="og:image:width"  content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card"        content="summary_large_image" />
+  <meta name="twitter:title"       content="Constant Contact: Monthly Marketing & Holiday Planning — Ricky Castillo" />
+  <meta name="twitter:description" content="A monthly infographic I researched, wrote, and designed for Constant Contact's small-business customers, from 2018 to 2023." />
+  <meta name="twitter:image"       content="https://rickycastillo.ca/images/og-preview.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: #FBFAF7;
+      color: #0E1A2B;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    a { color: #0E1A2B; text-decoration: none; }
+    a:hover { color: #0A6E64; }
+    a:focus-visible, button:focus-visible { outline: 3px solid #35C2B1; outline-offset: 3px; border-radius: 4px; }
+    p, h1, h2 { margin: 0; }
+    figure { margin: 0; }
+
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 0 40px; }
+
+    /* Header */
+    .site-header { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px 24px; padding: 20px 0; position: relative; }
+    .brand { display: flex; align-items: center; gap: 18px; }
+    .brand-name { font-size: 20px; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; }
+    .brand-line { display: block; width: 64px; height: 3px; border-radius: 2px; background: #35C2B1; }
+    .nav { display: flex; gap: 32px; font-size: 16px; font-weight: 500; }
+    .nav a { display: inline-flex; align-items: center; min-height: 44px; border-bottom: 3px solid transparent; }
+    .nav a.active { border-bottom-color: #35C2B1; font-weight: 700; }
+    .menu-btn { display: none; width: 44px; height: 44px; border: 0; background: transparent; align-items: center; justify-content: center; cursor: pointer; color: #0E1A2B; }
+
+    /* Hero */
+    .hero { position: relative; overflow: hidden; }
+    .hero-circle { position: absolute; z-index: 0; right: -160px; bottom: -300px; width: 640px; height: 640px; border-radius: 50%; background: #D5EEE9; }
+    .hero-inner { position: relative; display: flex; flex-wrap: wrap; gap: 24px; }
+    .hero-text { position: relative; z-index: 1; flex: 1 1 540px; min-width: 0; padding: 56px 0 64px; }
+    .eyebrow { display: flex; align-items: center; gap: 14px; margin-bottom: 20px; font-size: 14px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }
+    .eyebrow span { display: block; width: 48px; height: 3px; border-radius: 2px; background: #35C2B1; }
+    h1 { margin-bottom: 20px; font-size: 54px; line-height: 1.05; font-weight: 800; letter-spacing: -0.02em; }
+    .subtitle { margin-bottom: 20px; font-size: 26px; line-height: 1.3; }
+    .intro { max-width: 520px; font-size: 20px; line-height: 1.5; color: #2F3A4A; }
+    .hero-art { flex: 0 1 400px; min-width: 0; position: relative; z-index: 1; min-height: 440px; }
+    .hero-art img { position: absolute; left: 50%; top: 40px; width: 300px; margin-left: -140px; transform: rotate(5deg); border-radius: 6px; box-shadow: 0 24px 50px rgba(14,26,43,0.18); display: block; }
+
+    /* At a glance */
+    .glance { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); padding: 36px 0; border-bottom: 1px solid #DDDBD4; }
+    .glance > div { padding: 0 32px; border-left: 1px solid #DDDBD4; }
+    .glance > div:first-child { padding-left: 0; border-left: 0; }
+    .glance > div:last-child { padding-right: 0; }
+    .glance .big { margin-bottom: 4px; font-size: 28px; font-weight: 800; }
+    .glance .small { font-size: 16px; color: #2F3A4A; }
+
+    /* Compare */
+    .compare { display: flex; flex-wrap: wrap; gap: 48px; padding: 48px 0 44px; align-items: flex-start; }
+    .pair { display: flex; gap: 32px; flex: 0 0 auto; }
+    .thumb { display: block; overflow: hidden; border-radius: 6px; border: 1px solid #E1DFD8; background: #FFFFFF; box-shadow: 0 10px 24px rgba(14,26,43,0.10); }
+    .thumb img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top center; }
+    .thumb--lg { width: 220px; height: 320px; }
+    .thumb--sm { width: 160px; height: 210px; }
+    .cap { display: flex; align-items: center; gap: 10px; margin-top: 14px; }
+    .year { background: #CFEEE8; font-size: 13px; font-weight: 800; padding: 4px 10px; border-radius: 6px; }
+    .label { font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #566174; }
+    .divider { width: 1px; align-self: stretch; background: #DDDBD4; }
+    .format-text { flex: 1 1 320px; min-width: 0; }
+    h2 { font-size: 28px; font-weight: 800; }
+    .format-text h2 { margin-bottom: 14px; }
+    .format-text p { max-width: 480px; margin-bottom: 28px; font-size: 17px; line-height: 1.55; color: #2F3A4A; }
+    .mob-only { display: none; }
+
+    /* Result */
+    .result-wrap { padding-bottom: 40px; }
+    .result { display: flex; flex-wrap: wrap; align-items: center; gap: 20px 28px; background: #D5EEE9; border-radius: 14px; padding: 28px 36px; }
+    .result h2 { white-space: nowrap; }
+    .result .rule { width: 1px; height: 40px; background: #7FB5AD; }
+    .result p { flex: 1 1 420px; min-width: 0; font-size: 18px; line-height: 1.5; }
+
+    .back { padding-bottom: 56px; }
+    .back a { display: inline-flex; align-items: center; min-height: 44px; font-size: 16px; font-weight: 700; border-bottom: 3px solid #35C2B1; }
+
+
+    /* Footer */
+    .site-footer { border-top: 1px solid #DDDBD4; padding: 48px 0 0; }
+    .footer-inner { display: flex; flex-wrap: wrap; gap: 40px 64px; padding-bottom: 40px; }
+    .footer-brand { flex: 1 1 280px; min-width: 0; }
+    .footer-brand .brand-name { display: block; margin-bottom: 12px; }
+    .footer-brand p { max-width: 320px; font-size: 15px; line-height: 1.55; color: #2F3A4A; }
+    .footer-col { flex: 0 0 auto; min-width: 140px; }
+    .footer-col h3 { margin: 0 0 12px; font-size: 12px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #566174; }
+    .footer-col a { display: flex; align-items: center; min-height: 36px; font-size: 15px; }
+    .footer-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding: 20px 0 28px; border-top: 1px solid #DDDBD4; font-size: 13px; color: #566174; }
+
+    /* Tablet and narrow desktop */
+    @media (max-width: 1044px) {
+      .hero-text { padding-bottom: 0; }
+      .hero-art { flex: 1 1 100%; min-height: 440px; }
+      .hero-circle { right: auto; left: 50%; margin-left: -80px; bottom: -240px; width: 520px; height: 520px; }
+    }
+    @media (max-width: 980px) {
+      .compare { gap: 36px; }
+      .divider { display: none; }
+      .format-text { flex-basis: 100%; }
+    }
+    @media (max-width: 860px) {
+      .result { display: block; }
+      .result h2 { margin-bottom: 8px; }
+      .result .rule { display: none; }
+    }
+
+    /* Mobile */
+    @media (max-width: 760px) {
+      .wrap { padding: 0 20px; }
+      .site-header { padding: 8px 0; flex-wrap: nowrap; }
+      .brand { gap: 12px; }
+      .brand-name { font-size: 14px; }
+      .brand-line { width: 36px; }
+      .menu-btn { display: flex; margin-right: -10px; }
+      .nav { display: none; position: absolute; top: 100%; left: -20px; right: -20px; z-index: 10; flex-direction: column; gap: 0; padding: 8px 20px 12px; background: #FBFAF7; border-bottom: 1px solid #DDDBD4; box-shadow: 0 12px 24px rgba(14,26,43,0.08); }
+      .nav.open { display: flex; }
+      .nav a { border-bottom: 0; border-left: 3px solid transparent; padding-left: 12px; }
+      .nav a.active { border-left-color: #35C2B1; }
+
+      .hero-circle { left: auto; margin-left: 0; right: -120px; bottom: -200px; width: 400px; height: 400px; }
+      .hero-inner { flex-direction: column; gap: 0; }
+      .hero-text { flex: 0 0 auto; padding: 20px 0 0; }
+      .eyebrow { gap: 12px; margin-bottom: 14px; font-size: 12px; }
+      .eyebrow span { width: 36px; }
+      h1 { margin-bottom: 12px; font-size: 36px; line-height: 1.06; }
+      .subtitle { margin-bottom: 12px; font-size: 18px; }
+      .intro { font-size: 16px; }
+      .hero-art { flex: 0 0 auto; min-height: 0; height: 270px; margin-top: 20px; }
+      .hero-art img { top: 28px; width: 200px; margin-left: -100px; transform: rotate(4deg); box-shadow: 0 16px 36px rgba(14,26,43,0.18); }
+
+      .glance { grid-template-columns: 1fr; padding: 0; border-bottom: 0; }
+      .glance > div { padding: 16px 0; border-left: 0; border-bottom: 1px solid #DDDBD4; }
+      .glance > div:last-child { border-bottom: 0; }
+      .glance .big { margin-bottom: 2px; font-size: 20px; }
+      .glance .small { font-size: 14px; }
+
+      .compare { display: block; padding: 20px 0 0; }
+      .compare.desk-only { display: none; }
+      .mob-only { display: block; }
+      .compare h2 { margin-bottom: 10px; font-size: 22px; }
+      .compare .m-text { margin-bottom: 24px; font-size: 15px; line-height: 1.55; color: #2F3A4A; }
+      .m-list { display: flex; flex-direction: column; gap: 20px; }
+      .m-item { display: flex; align-items: center; gap: 16px; }
+      .m-item .thumb { flex: 0 0 110px; width: 110px; height: 140px; box-shadow: 0 8px 20px rgba(14,26,43,0.10); }
+      .m-item figcaption { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+
+      .result-wrap { padding: 32px 20px 40px; }
+      .result { display: block; padding: 22px 20px; }
+      .result h2 { margin-bottom: 8px; font-size: 22px; }
+      .result .rule { display: none; }
+      .result p { font-size: 16px; }
+      .back { padding-bottom: 40px; }
+      .site-footer { padding-top: 36px; }
+      .footer-inner { gap: 28px 24px; padding-bottom: 28px; }
+      .footer-brand { flex: 1 1 100%; }
+      .footer-col { flex: 1 1 40%; min-width: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="wrap">
+    <header class="site-header">
+      <a href="../index.html" class="brand" aria-label="Ricky Castillo, home">
+        <span class="brand-name">Ricky Castillo</span>
+        <span class="brand-line" aria-hidden="true"></span>
+      </a>
+      <button type="button" class="menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+        <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+        <a href="../index.html#work" class="active">Work</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+  </div>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <div class="hero-circle" aria-hidden="true"></div>
+        <div class="hero-text">
+          <p class="eyebrow">Case study<span aria-hidden="true"></span></p>
+          <h1>Monthly Marketing &amp; Holiday Planning</h1>
+          <p class="subtitle">Constant Contact · 2018–2023</p>
+          <p class="intro">A monthly infographic I researched, wrote, and designed for Constant Contact's small-business customers.</p>
+        </div>
+        <div class="hero-art">
+          <img src="../images/mmhp-feb-2018.jpg" alt="" />
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <section class="glance" aria-label="Project at a glance">
+        <div>
+          <p class="big">5 years</p>
+          <p class="small">Monthly editions</p>
+        </div>
+        <div>
+          <p class="big">My role</p>
+          <p class="small">Research, writing, art direction, design</p>
+        </div>
+        <div>
+          <p class="big">Shared through</p>
+          <p class="small">Sales and company blog</p>
+        </div>
+      </section>
+
+      <!-- Desktop layout -->
+      <section class="compare desk-only">
+        <div class="pair">
+          <figure>
+            <a class="thumb thumb--lg" href="../images/mmhp-feb-2018.jpg" target="_blank" rel="noopener" aria-label="Open the February 2018 infographic full size">
+              <img src="../images/mmhp-feb-2018.jpg" alt="February 2018 Marketing and Holiday Planning infographic in the original Constant Contact identity" />
+            </a>
+            <figcaption class="cap"><span class="year">2018</span><span class="label">Original identity</span></figcaption>
+          </figure>
+          <figure>
+            <a class="thumb thumb--lg" href="../images/mmhp-mar-2022.jpg" target="_blank" rel="noopener" aria-label="Open the March 2022 infographic full size">
+              <img src="../images/mmhp-mar-2022.jpg" alt="March 2022 Marketing and Holiday Planning infographic in the updated Constant Contact brand" />
+            </a>
+            <figcaption class="cap"><span class="year">2022</span><span class="label">Updated brand</span></figcaption>
+          </figure>
+        </div>
+        <div class="divider" aria-hidden="true"></div>
+        <div class="format-text">
+          <h2>A consistent format</h2>
+          <p>The infographic went through two major visual redesigns, including one following Constant Contact's brand overhaul. Otherwise, I kept the monthly format familiar and efficient, with small adjustments each month.</p>
+          <figure>
+            <a class="thumb thumb--sm" href="../images/mmhp-oct-2022.jpg" target="_blank" rel="noopener" aria-label="Open the October 2022 infographic full size">
+              <img src="../images/mmhp-oct-2022.jpg" alt="October 2022 Marketing and Holiday Planning infographic" />
+            </a>
+            <figcaption class="cap"><span class="label">October 2022</span></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Mobile layout -->
+      <section class="compare mob-only">
+        <h2>A consistent format</h2>
+        <p class="m-text">The infographic went through two major visual redesigns, including one following Constant Contact's brand overhaul. Otherwise, I kept the monthly format familiar and efficient, with small adjustments each month.</p>
+        <div class="m-list">
+          <figure class="m-item">
+            <a class="thumb" href="../images/mmhp-feb-2018.jpg" target="_blank" rel="noopener" aria-label="Open the February 2018 infographic full size">
+              <img src="../images/mmhp-feb-2018.jpg" alt="February 2018 Marketing and Holiday Planning infographic in the original Constant Contact identity" />
+            </a>
+            <figcaption><span class="year">2018</span><span class="label">Original identity</span></figcaption>
+          </figure>
+          <figure class="m-item">
+            <a class="thumb" href="../images/mmhp-mar-2022.jpg" target="_blank" rel="noopener" aria-label="Open the March 2022 infographic full size">
+              <img src="../images/mmhp-mar-2022.jpg" alt="March 2022 Marketing and Holiday Planning infographic in the updated Constant Contact brand" />
+            </a>
+            <figcaption><span class="year">2022</span><span class="label">Updated brand</span></figcaption>
+          </figure>
+          <figure class="m-item">
+            <a class="thumb" href="../images/mmhp-oct-2022.jpg" target="_blank" rel="noopener" aria-label="Open the October 2022 infographic full size">
+              <img src="../images/mmhp-oct-2022.jpg" alt="October 2022 Marketing and Holiday Planning infographic" />
+            </a>
+            <figcaption><span class="label">October 2022</span></figcaption>
+          </figure>
+        </div>
+      </section>
+    </div>
+
+    <div class="wrap result-wrap">
+      <section class="result">
+        <h2>The result</h2>
+        <div class="rule" aria-hidden="true"></div>
+        <p>It went out every month for five years, was used by both Sales and customers, and was shared as blog posts too.</p>
+      </section>
+    </div>
+
+    <div class="wrap back">
+      <a href="../index.html#work">← All case studies</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="brand-name">Ricky Castillo</span>
+          <p>Visual &amp; UX Designer based in Burnaby, BC. Open to remote and Vancouver roles.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Work</h3>
+          <a href="ssm-part1.html">Sales Repository — Part 1</a>
+          <a href="ssm-part2.html">Sales Repository — Part 2 ✦</a>
+          <a href="wayfair.html">Wayfair</a>
+          <a href="monthly-marketing-newsletter.html">Monthly Marketing</a>
+          <a href="edge-of-eternity.html">Edge of Eternity</a>
+        </div>
+        <div class="footer-col">
+          <h3>Connect</h3>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+          <a href="https://www.linkedin.com/in/rickycastillo1" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="../links/Ricky_Castillo_Visual_UX_Designer_Resume.pdf" target="_blank" download>Resume ↗</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Ricky Castillo.</p>
+        <p>Burnaby, BC · Available for remote work</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('menu-btn');
+      var nav = document.getElementById('site-nav');
+      if (!btn || !nav) return;
+      btn.addEventListener('click', function () {
+        var open = nav.classList.toggle('open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      });
+    })();
+  </script>
+</body>
+</html>
