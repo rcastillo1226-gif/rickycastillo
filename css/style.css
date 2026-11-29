@@ -219,14 +219,8 @@ h3 { font-size: 1.1rem; }
   transition: border-color var(--transition), transform var(--transition);
   text-decoration: none; color: inherit;
 }
-.case-card--ssm { grid-template-columns: 440px 1fr; }
+.case-card--ssm { grid-template-columns: 480px 1fr; }
 .case-card--ssm .case-img img { object-position: top; }
-.case-card--ssm .case-img::after {
-  content: '';
-  position: absolute; inset: 0;
-  background: linear-gradient(135deg, rgba(245,166,35,0.08) 0%, rgba(27,85,229,0.18) 100%);
-  pointer-events: none;
-}
 .case-card:hover { border-color: var(--border-md); transform: translateY(-3px); }
 .case-card:hover .case-img img { transform: scale(1.03); }
 .case-card:hover .case-arrow { transform: translateX(4px); }
