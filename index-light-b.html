@@ -267,8 +267,10 @@
     .o-hero-image-frame { width: 100%; max-width: 420px; aspect-ratio: 3/4; border-radius: 28px; overflow: hidden; background: #162040; position: relative; z-index: 1; box-shadow: 0 24px 60px rgba(0,0,0,0.3); }
     .o-hero-image-frame img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 12%; display: block; }
     .work-h { padding-top: 24px; }
-    .band-fade { height: 360px; margin-bottom: -190px; background: linear-gradient(to bottom, rgb(22,40,79) 0%, rgb(25,43,82) 7%, rgb(35,52,92) 14%, rgb(49,67,107) 21%, rgb(68,85,125) 29%, rgb(90,106,147) 36%, rgb(114,129,171) 43%, rgb(138,153,196) 50%, rgb(163,175,214) 57%, rgb(187,196,225) 64%, rgb(209,215,234) 71%, rgb(227,231,243) 79%, rgb(242,244,249) 86%, rgb(252,252,253) 93%, rgb(255,255,255) 100%); pointer-events: none; }
-    .work-h { position: relative; }
+    .band-fade { height: 320px; margin-bottom: 0; background: linear-gradient(to bottom, rgb(22,40,79) 0%, rgb(26,44,83) 7%, rgb(36,54,93) 14%, rgb(52,69,109) 21%, rgb(73,89,130) 29%, rgb(97,112,154) 36%, rgb(123,138,181) 43%, rgb(150,164,208) 50%, rgb(164,178,217) 57%, rgb(178,191,226) 64%, rgb(190,203,233) 71%, rgb(201,213,240) 79%, rgb(210,221,245) 86%, rgb(215,226,249) 93%, rgb(217,228,250) 100%); pointer-events: none; }
+    .sky { background: linear-gradient(to bottom, #D9E4FA 0%, #D9E4FA 45%, #FFFFFF 100%); padding-bottom: 32px; }
+    .work-h { position: relative; padding-top: 0; }
+    .about { background: #FFFFFF; border: 1px solid #E1DFD8; box-shadow: 0 10px 24px rgba(14,26,43,0.06); }
     main .wrap { position: relative; z-index: 1; }
 
     .card, .series a { background: #FFFFFF; }
@@ -379,7 +381,7 @@
 
   <div class="band-fade" aria-hidden="true"></div>
 
-  <main>
+  <main class="sky">
     <div class="wrap">
       <section class="work-h" id="work">
         <h2>Case studies</h2>
