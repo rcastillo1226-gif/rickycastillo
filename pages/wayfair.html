@@ -5,13 +5,13 @@
   <link rel="icon" type="image/png" href="../images/RC_Favicon_300px.png" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Wayfair: Operational Mapping System — Ricky Castillo</title>
-  <meta name="description" content="Building a standardized mapping system for Wayfair's first retail flagship — 28 maps, 26 departments, adopted store-wide before opening day." />
+  <meta name="description" content="Store maps for the launch of Wayfair's 150,000 sq. ft. Chicago flagship, built in InDesign, moved to Google Slides, and pitched as a mobile app." />
 
   <!-- Open Graph / social preview -->
   <meta property="og:type"        content="article" />
   <meta property="og:url"         content="https://rickycastillo.ca/pages/wayfair.html" />
   <meta property="og:title"       content="Wayfair: Operational Mapping System — Ricky Castillo" />
-  <meta property="og:description" content="Building a standardized mapping system for Wayfair's first retail flagship — 28 maps, 26 departments, adopted store-wide before opening day." />
+  <meta property="og:description" content="Store maps for the launch of Wayfair's 150,000 sq. ft. Chicago flagship, built in InDesign, moved to Google Slides, and pitched as a mobile app." />
   <meta property="og:image"       content="https://rickycastillo.ca/images/og-preview.png" />
   <meta property="og:image:width"  content="1200" />
   <meta property="og:image:height" content="630" />
@@ -19,206 +19,371 @@
   <!-- Twitter Card -->
   <meta name="twitter:card"        content="summary_large_image" />
   <meta name="twitter:title"       content="Wayfair: Operational Mapping System — Ricky Castillo" />
-  <meta name="twitter:description" content="Building a standardized mapping system for Wayfair's first retail flagship — 28 maps, 26 departments, adopted store-wide before opening day." />
+  <meta name="twitter:description" content="Store maps for the launch of Wayfair's 150,000 sq. ft. Chicago flagship, built in InDesign, moved to Google Slides, and pitched as a mobile app." />
   <meta name="twitter:image"       content="https://rickycastillo.ca/images/og-preview.png" />
 
-  <link rel="stylesheet" href="../css/style.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: #FBFAF7;
+      color: #0E1A2B;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    a { color: #0E1A2B; text-decoration: none; }
+    a:hover { color: #7A2E96; }
+    a:focus-visible, button:focus-visible { outline: 3px solid #B65FD0; outline-offset: 3px; border-radius: 4px; }
+    p, h1, h2 { margin: 0; }
+    figure { margin: 0; }
+
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 0 40px; }
+
+    /* Header */
+    .site-header { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px 24px; padding: 20px 0; position: relative; }
+    .brand { display: flex; align-items: center; gap: 18px; }
+    .brand-name { font-size: 20px; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; }
+    .brand-line { display: block; width: 64px; height: 3px; border-radius: 2px; background: #B65FD0; }
+    .nav { display: flex; gap: 32px; font-size: 16px; font-weight: 500; }
+    .nav a { display: inline-flex; align-items: center; min-height: 44px; border-bottom: 3px solid transparent; }
+    .nav a.active { border-bottom-color: #B65FD0; font-weight: 700; }
+    .menu-btn { display: none; width: 44px; height: 44px; border: 0; background: transparent; align-items: center; justify-content: center; cursor: pointer; color: #0E1A2B; }
+
+    /* Hero */
+    .hero { position: relative; overflow: hidden; }
+    .hero-circle { position: absolute; z-index: 0; right: -160px; bottom: -300px; width: 640px; height: 640px; border-radius: 50%; background: #F1E1F6; }
+    .hero-inner { position: relative; display: flex; flex-wrap: wrap; gap: 24px; }
+    .hero-text { position: relative; z-index: 1; flex: 1 1 540px; min-width: 0; padding: 56px 0 64px; }
+    .eyebrow { display: flex; align-items: center; gap: 14px; margin-bottom: 20px; font-size: 14px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }
+    .eyebrow span { display: block; width: 48px; height: 3px; border-radius: 2px; background: #B65FD0; }
+    h1 { margin-bottom: 20px; font-size: 54px; line-height: 1.05; font-weight: 800; letter-spacing: -0.02em; }
+    .subtitle { margin-bottom: 20px; font-size: 26px; line-height: 1.3; }
+    .intro { max-width: 520px; font-size: 20px; line-height: 1.5; color: #2F3A4A; }
+    .hero-art { flex: 0 1 400px; min-width: 0; position: relative; z-index: 1; min-height: 440px; }
+    .hero-art img { position: absolute; left: 50%; top: 40px; width: 300px; margin-left: -140px; transform: rotate(5deg); border-radius: 6px; box-shadow: 0 24px 50px rgba(14,26,43,0.18); display: block; }
+
+    /* At a glance */
+    .glance { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); padding: 36px 0; border-bottom: 1px solid #DDDBD4; }
+    .glance > div { padding: 0 32px; border-left: 1px solid #DDDBD4; }
+    .glance > div:first-child { padding-left: 0; border-left: 0; }
+    .glance > div:last-child { padding-right: 0; }
+    .glance .big { margin-bottom: 4px; font-size: 28px; font-weight: 800; }
+    .glance .small { font-size: 16px; color: #2F3A4A; }
+
+    /* Compare */
+    .compare { display: flex; flex-wrap: wrap; gap: 48px; padding: 48px 0 44px; align-items: flex-start; }
+    .pair { display: flex; gap: 32px; flex: 0 0 auto; }
+    .thumb { display: block; overflow: hidden; border-radius: 6px; border: 1px solid #E1DFD8; background: #FFFFFF; box-shadow: 0 10px 24px rgba(14,26,43,0.10); }
+    .thumb img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top center; }
+    .thumb--lg { width: 220px; height: 320px; }
+    .thumb--sm { width: 160px; height: 210px; }
+    .cap { display: flex; align-items: center; gap: 10px; margin-top: 14px; }
+    .year { background: #EAD2F2; font-size: 13px; font-weight: 800; padding: 4px 10px; border-radius: 6px; }
+    .label { font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #566174; }
+    .divider { width: 1px; align-self: stretch; background: #DDDBD4; }
+    .format-text { flex: 1 1 320px; min-width: 0; }
+    h2 { font-size: 28px; font-weight: 800; }
+    .format-text h2 { margin-bottom: 14px; }
+    .format-text p { max-width: 480px; margin-bottom: 28px; font-size: 17px; line-height: 1.55; color: #2F3A4A; }
+    .mob-only { display: none; }
+
+    /* Result */
+    .result-wrap { padding-bottom: 40px; }
+    .result { display: flex; flex-wrap: wrap; align-items: center; gap: 20px 28px; background: #F1E1F6; border-radius: 14px; padding: 28px 36px; }
+    .result h2 { white-space: nowrap; }
+    .result .rule { width: 1px; height: 40px; background: #CB9BDC; }
+    .result p { flex: 1 1 420px; min-width: 0; font-size: 18px; line-height: 1.5; }
+
+    .back { padding-bottom: 56px; }
+    .back a { display: inline-flex; align-items: center; min-height: 44px; font-size: 16px; font-weight: 700; border-bottom: 3px solid #B65FD0; }
+
+
+    /* Footer */
+    .site-footer { border-top: 1px solid #DDDBD4; padding: 48px 0 0; }
+    .footer-inner { display: flex; flex-wrap: wrap; gap: 40px 64px; padding-bottom: 40px; }
+    .footer-brand { flex: 1 1 280px; min-width: 0; }
+    .footer-brand .brand-name { display: block; margin-bottom: 12px; }
+    .footer-brand p { max-width: 320px; font-size: 15px; line-height: 1.55; color: #2F3A4A; }
+    .footer-col { flex: 0 0 auto; min-width: 140px; }
+    .footer-col h3 { margin: 0 0 12px; font-size: 12px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #566174; }
+    .footer-col a { display: flex; align-items: center; min-height: 36px; font-size: 15px; }
+    .footer-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding: 20px 0 28px; border-top: 1px solid #DDDBD4; font-size: 13px; color: #566174; }
+
+    /* Tablet and narrow desktop */
+    @media (max-width: 1044px) {
+      .hero-text { padding-bottom: 0; }
+      .hero-art { flex: 1 1 100%; min-height: 440px; }
+      .hero-circle { right: auto; left: 50%; margin-left: -80px; bottom: -240px; width: 520px; height: 520px; }
+    }
+    @media (max-width: 980px) {
+      .compare { gap: 36px; }
+      .divider { display: none; }
+      .format-text { flex-basis: 100%; }
+    }
+    @media (max-width: 860px) {
+      .result { display: block; }
+      .result h2 { margin-bottom: 8px; }
+      .result .rule { display: none; }
+    }
+
+    /* Mobile */
+    @media (max-width: 760px) {
+      .wrap { padding: 0 20px; }
+      .site-header { padding: 8px 0; flex-wrap: nowrap; }
+      .brand { gap: 12px; }
+      .brand-name { font-size: 14px; }
+      .brand-line { width: 36px; }
+      .menu-btn { display: flex; margin-right: -10px; }
+      .nav { display: none; position: absolute; top: 100%; left: -20px; right: -20px; z-index: 10; flex-direction: column; gap: 0; padding: 8px 20px 12px; background: #FBFAF7; border-bottom: 1px solid #DDDBD4; box-shadow: 0 12px 24px rgba(14,26,43,0.08); }
+      .nav.open { display: flex; }
+      .nav a { border-bottom: 0; border-left: 3px solid transparent; padding-left: 12px; }
+      .nav a.active { border-left-color: #B65FD0; }
+
+      .hero-circle { left: auto; margin-left: 0; right: -120px; bottom: -200px; width: 400px; height: 400px; }
+      .hero-inner { flex-direction: column; gap: 0; }
+      .hero-text { flex: 0 0 auto; padding: 20px 0 0; }
+      .eyebrow { gap: 12px; margin-bottom: 14px; font-size: 12px; }
+      .eyebrow span { width: 36px; }
+      h1 { margin-bottom: 12px; font-size: 36px; line-height: 1.06; }
+      .subtitle { margin-bottom: 12px; font-size: 18px; }
+      .intro { font-size: 16px; }
+      .hero-art { flex: 0 0 auto; min-height: 0; height: 270px; margin-top: 20px; }
+      .hero-art img { top: 28px; width: 200px; margin-left: -100px; transform: rotate(4deg); box-shadow: 0 16px 36px rgba(14,26,43,0.18); }
+
+      .glance { grid-template-columns: 1fr; padding: 0; border-bottom: 0; }
+      .glance > div { padding: 16px 0; border-left: 0; border-bottom: 1px solid #DDDBD4; }
+      .glance > div:last-child { border-bottom: 0; }
+      .glance .big { margin-bottom: 2px; font-size: 20px; }
+      .glance .small { font-size: 14px; }
+
+      .compare { display: block; padding: 20px 0 0; }
+      .compare.desk-only { display: none; }
+      .mob-only { display: block; }
+      .compare h2 { margin-bottom: 10px; font-size: 22px; }
+      .compare .m-text { margin-bottom: 24px; font-size: 15px; line-height: 1.55; color: #2F3A4A; }
+      .m-list { display: flex; flex-direction: column; gap: 20px; }
+      .m-item { display: flex; align-items: center; gap: 16px; }
+      .m-item .thumb { flex: 0 0 110px; width: 110px; height: 140px; box-shadow: 0 8px 20px rgba(14,26,43,0.10); }
+      .m-item figcaption { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+
+      .result-wrap { padding: 32px 20px 40px; }
+      .result { display: block; padding: 22px 20px; }
+      .result h2 { margin-bottom: 8px; font-size: 22px; }
+      .result .rule { display: none; }
+      .result p { font-size: 16px; }
+      .back { padding-bottom: 40px; }
+      .site-footer { padding-top: 36px; }
+      .footer-inner { gap: 28px 24px; padding-bottom: 28px; }
+      .footer-brand { flex: 1 1 100%; }
+      .footer-col { flex: 1 1 40%; min-width: 0; }
+    }
+    /* Case study blocks */
+    .hero-art img { width: 440px; margin-left: -210px; top: 90px; transform: rotate(-3deg); }
+    .block { padding: 48px 0 8px; }
+    .block h2 { margin-bottom: 14px; }
+    .block > p { max-width: 640px; font-size: 18px; line-height: 1.55; color: #2F3A4A; margin-bottom: 28px; }
+    .duo { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; }
+    .duo .thumb { width: 100%; height: auto; aspect-ratio: 3 / 2; }
+    .duo .thumb img { height: 100%; object-fit: cover; }
+    .duo--fit .thumb { aspect-ratio: 6 / 5; background: #F3F2EC; }
+    .duo--fit .thumb img { object-fit: contain; }
+    .notes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin-top: 28px; }
+    .notes p { padding-top: 14px; border-top: 3px solid #B65FD0; font-size: 16px; line-height: 1.5; color: #2F3A4A; }
+    .principles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin-bottom: 32px; }
+    .principles div { padding: 18px 20px; background: #FFFFFF; border: 1px solid #E1DFD8; border-radius: 10px; }
+    .principles strong { display: block; margin-bottom: 4px; font-size: 18px; font-weight: 800; }
+    .principles span { font-size: 15px; line-height: 1.45; color: #2F3A4A; }
+    .swatches { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px; }
+    .sw { border-radius: 10px; overflow: hidden; border: 1px solid #E1DFD8; background: #FFFFFF; }
+    .sw i { display: block; height: 72px; }
+    .sw b { display: block; padding: 10px 12px 0; font-size: 14px; font-weight: 800; }
+    .sw span { display: block; padding: 2px 12px 12px; font-size: 12px; color: #566174; letter-spacing: 0.04em; }
+    .duo .cap { margin-top: 12px; }
+    @media (max-width: 860px) { .swatches { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    @media (max-width: 760px) {
+      .hero-art img { width: 290px; margin-left: -145px; top: 20px; }
+      .hero-art { height: 240px; }
+      .block { padding-top: 36px; }
+      .block h2 { font-size: 22px; }
+      .block > p { font-size: 16px; }
+      .duo, .notes, .principles { grid-template-columns: 1fr; gap: 24px; }
+      .notes { gap: 16px; }
+      .principles { gap: 12px; }
+    }
+
+    .duo--tall .thumb { aspect-ratio: 1 / 1; background: #0E1B2E; }
+    .duo--tall .thumb img { object-fit: cover; object-position: top center; }
+    .full { margin-top: 28px; }
+    .full .thumb { width: 100%; height: auto; background: #F3F2EC; }
+    .full .thumb img { height: auto; object-fit: contain; }
+    .backlink { margin-top: 18px; }
+    .backlink a { font-size: 15px; font-weight: 700; border-bottom: 3px solid #B65FD0; padding-bottom: 2px; }
+    .frame { border: 1px solid #E1DFD8; border-radius: 10px; overflow: hidden; background: #FFFFFF; box-shadow: 0 10px 24px rgba(14,26,43,0.10); margin-top: 28px; }
+    .frame-bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 18px; border-bottom: 1px solid #E1DFD8; }
+    .frame-bar span { font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #566174; }
+    .frame-bar a { font-size: 14px; font-weight: 700; border-bottom: 2px solid #B65FD0; }
+    .frame iframe { display: block; width: 100%; border: 0; background: #0E1B2E; }
+    .frame .open-btn { display: none; }
+    @media (max-width: 760px) {
+      .frame iframe { display: none; }
+      .frame .open-btn { display: block; padding: 18px; text-align: center; font-weight: 700; }
+    }
+
+    .stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; margin-top: 8px; }
+    .stats div { padding: 22px 20px; background: #FFFFFF; border: 1px solid #E1DFD8; border-radius: 12px; }
+    .stats strong { display: block; font-size: 34px; font-weight: 800; line-height: 1.1; margin-bottom: 6px; }
+    .stats span { font-size: 15px; color: #2F3A4A; line-height: 1.4; }
+    .callout { margin: 0 0 8px; padding: 18px 22px; background: #FFFFFF; border-left: 4px solid #B65FD0; border-radius: 0 10px 10px 0; font-size: 18px; line-height: 1.5; max-width: 640px; }
+    .stack { display: flex; flex-direction: column; gap: 28px; }
+    .stack .thumb { width: 100%; height: auto; background: #FFFFFF; }
+    .stack .thumb img { height: auto; object-fit: contain; }
+    .duo--auto .thumb { aspect-ratio: auto; background: #FFFFFF; }
+    .duo--auto .thumb img { height: auto; object-fit: contain; }
+    .duo--auto { align-items: start; }
+    @media (max-width: 860px) { .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 760px) { .stats strong { font-size: 28px; } .callout { font-size: 16px; } }
+    .hero-art img { width: 300px; margin-left: -140px; top: 40px; transform: rotate(5deg); }
+    @media (max-width: 760px) { .hero-art img { width: 200px; margin-left: -100px; top: 28px; } .hero-art { height: 270px; } }
+  </style>
 </head>
 <body>
 
-  <nav class="nav">
-    <div class="container">
-      <a href="../index.html" class="nav-brand">Ricky <span>Castillo</span></a>
-      <ul class="nav-links">
-        <li><a href="../index.html" class="nav-link">Home</a></li>
-        <li><a href="about.html" class="nav-link">About</a></li>
-        <li><a href="contact.html" class="nav-link">Contact</a></li>
-        <li><a href="../links/Ricky_Castillo_Visual_UX_Designer_Resume.pdf" class="nav-link cta" target="_blank" download>Resume ↗</a></li>
-      </ul>
-      <button class="nav-mobile-toggle" aria-label="Toggle menu" aria-expanded="false">
-        <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
-          <path d="M3 6h16M3 11h16M3 16h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-        </svg>
+  <div class="wrap">
+    <header class="site-header">
+      <a href="../index.html" class="brand" aria-label="Ricky Castillo, home">
+        <span class="brand-name">Ricky Castillo</span>
+        <span class="brand-line" aria-hidden="true"></span>
+      </a>
+      <button type="button" class="menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+        <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
-    </div>
-    <ul class="nav-mobile">
-      <li><a href="../index.html" class="nav-link">Home</a></li>
-      <li><a href="about.html" class="nav-link">About</a></li>
-      <li><a href="contact.html" class="nav-link">Contact</a></li>
-      <li><a href="../links/Ricky_Castillo_Visual_UX_Designer_Resume.pdf" class="nav-link" target="_blank" download>Resume ↗</a></li>
-    </ul>
-  </nav>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+        <a href="../index.html#work" class="active">Work</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+  </div>
 
-  <div class="container">
-    <section class="cs-hero">
-      <p class="cs-hero-label label">Wayfair · Senior Associate, Visual Production · 2023</p>
-      <h1>Wayfair: Operational Mapping System</h1>
-      <p class="cs-hero-desc">Store maps for the launch of Wayfair's 150,000 sq. ft. Chicago flagship.</p>
-      <div class="cs-meta-grid">
-        <div class="cs-meta-item"><div class="cs-meta-label">Role</div><div class="cs-meta-value">Senior Associate, Visual Production</div></div>
-        <div class="cs-meta-item"><div class="cs-meta-label">Tools</div><div class="cs-meta-value">Adobe InDesign, Google Slides, Figma</div></div>
-        <div class="cs-meta-item"><div class="cs-meta-label">Timeline</div><div class="cs-meta-value">6 months</div></div>
-        <div class="cs-meta-item"><div class="cs-meta-label">Context</div><div class="cs-meta-value">Physical retail · Live store environment</div></div>
-      </div>
-      <div class="cs-hero-split fade-in">
-        <div class="cs-hero-split-text">
-          <div class="cs-section-label" style="margin-bottom:16px;">Quick summary</div>
-          <div class="cs-phases">
-            <div class="cs-phase">
-              <span class="cs-phase-num">The Problem</span>
-              <div>
-                <div class="cs-phase-desc">The existing maps were made ad hoc in Google Slides, with no consistent look and no landmarks like doors or elevators. Associates had a hard time finding their place in a 150,000 sq. ft. store during a time-critical launch.</div>
-              </div>
-            </div>
-            <div class="cs-phase">
-              <span class="cs-phase-num">The Fix</span>
-              <div>
-                <div class="cs-phase-desc">I built a map system in InDesign, then moved it to Google Slides when the wider team needed to edit it. I also prototyped a mobile app concept to pitch to leadership.</div>
-              </div>
-            </div>
-            <div class="cs-phase">
-              <span class="cs-phase-num">The Result</span>
-              <div>
-                <div class="cs-phase-desc">28 maps across 26 departments, used by hundreds of employees as the main navigation and execution tool before and after the grand opening.</div>
-              </div>
-            </div>
-          </div>
+  <main>
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <div class="hero-circle" aria-hidden="true"></div>
+        <div class="hero-text">
+          <p class="eyebrow">Case study<span aria-hidden="true"></span></p>
+          <h1>Wayfair: Operational Mapping System</h1>
+          <p class="subtitle">Wayfair · Senior Associate, Visual Production · 2023</p>
+          <p class="intro">Store maps for the launch of Wayfair's 150,000 sq. ft. Chicago flagship.</p>
         </div>
-        <div class="cs-hero-split-img">
-          <img src="../images/Iphone Mockups.png" alt="Wayfair operational mapping system — mobile prototype mockups" />
+        <div class="hero-art">
+          <img src="../images/Iphone Mockups.png" alt="Wayfair mobile prototype mockups" />
         </div>
       </div>
     </section>
+    <div class="wrap">
+      <section class="glance" aria-label="Project at a glance">
+        <div>
+          <p class="big">6 months</p>
+          <p class="small">2023</p>
+        </div>
+        <div>
+          <p class="big">My role</p>
+          <p class="small">Senior Associate, Visual Production</p>
+        </div>
+        <div>
+          <p class="big">Tools</p>
+          <p class="small">InDesign, Google Slides, Figma</p>
+        </div>
+      </section>
 
-    <div class="cs-body">
+      <section class="block">
+        <h2>The problem</h2>
+        <p>The existing maps were made ad hoc in Google Slides, with no consistent look and no landmarks like doors or elevators. Associates had a hard time finding their place in a 150,000 sq. ft. store during a time-critical launch.</p>
+        <div class="full">
+          <a class="thumb" href="../images/wayfair-retail-map-system-before-after.png.png" target="_blank" rel="noopener" aria-label="Open the before and after map comparison full size">
+            <img src="../images/wayfair-retail-map-system-before-after.png.png" alt="Before and after comparison of the Wayfair store maps" />
+          </a>
+          <p class="cap" style="margin-top:12px;"><span class="label">Before and after: the original map vs the redesigned system</span></p>
+        </div>
+      </section>
 
-      <div class="cs-section fade-in">
-        <div class="cs-section-label">Research</div>
+      <section class="block">
         <h2>Visiting the store</h2>
         <p>I visited the Chicago store with a first draft in hand. I noticed that every existing map faced a different direction, so associates had to rotate each one to match where they were standing.</p>
-        <div class="cs-callout">
-          <p>So I locked every map to the view from the main entrance.</p>
-        </div>
-      </div>
+        <p class="callout">So I locked every map to the view from the main entrance.</p>
+      </section>
 
-      <div class="cs-section fade-in">
-        <div class="cs-section-label">Phase 1</div>
-        <h2>Building in InDesign</h2>
+      <section class="block">
+        <h2>Phase 1: Building in InDesign</h2>
         <p>My manager asked for the system in InDesign. I built it with character styles, department colors, and landmarks, designed for print, web, and Zebra handhelds. It was faster to navigate, but nobody else on the team could edit it, so every update came through me.</p>
-      </div>
+      </section>
 
-      <div class="cs-section fade-in">
-        <div class="cs-section-label">Phase 2</div>
-        <h2>Migrating to Google Slides</h2>
-        <p>Leadership needed a format everyone could edit, so I rebuilt the whole system in Google Slides and kept as much of the design as I could. Three rules held it together:</p>
-        <div class="cs-phases" style="margin-top: 20px;">
-          <div class="cs-phase">
-            <span class="cs-phase-num">Rule 1</span>
-            <div>
-              <div class="cs-phase-title">Department Locator Keys</div>
-              <div class="cs-phase-desc">A mini-map on every slide showing where you're standing in the store.</div>
-            </div>
-          </div>
-          <div class="cs-phase">
-            <span class="cs-phase-num">Rule 2</span>
-            <div>
-              <div class="cs-phase-title">Predefined Color Styles</div>
-              <div class="cs-phase-desc">Colors that work on screen and in print, so updates stay quick and consistent.</div>
-            </div>
-          </div>
-          <div class="cs-phase">
-            <span class="cs-phase-num">Rule 3</span>
-            <div>
-              <div class="cs-phase-title">Standardized Labeling</div>
-              <div class="cs-phase-desc">One naming convention across the whole store.</div>
-            </div>
-          </div>
+      <section class="block">
+        <h2>Phase 2: Migrating to Google Slides</h2>
+        <p>Leadership needed a format everyone could edit, so I rebuilt the whole system in Google Slides and kept as much of the design as I could. Three rules held it together.</p>
+        <div class="notes">
+          <p><strong>Department locator keys.</strong> A mini-map on every slide showing where you're standing in the store.</p>
+          <p><strong>Predefined color styles.</strong> Colors that work on screen and in print, so updates stay quick and consistent.</p>
+          <p><strong>Standardized labeling.</strong> One naming convention across the whole store.</p>
         </div>
+      </section>
 
-        <figure class="cs-full-img" style="margin-top: 32px;">
-          <img src="../images/wayfair-retail-map-system-before-after.png.png" alt="Before and after comparison of the Wayfair store mapping system: ad hoc Google Slides vs the redesigned system with spatial context, color coding, and department locator keys" />
-          <figcaption>Before and after: the original map vs the redesigned system.</figcaption>
-        </figure>
-      </div>
-
-      <div class="cs-section fade-in">
-        <div class="cs-section-label">Phase 3</div>
-        <h2>Pitching a mobile app</h2>
-        <p>My manager then asked for a mobile app concept to pitch to leadership. Associates were flipping between the map and a separate inventory document, so the prototype puts both in one place: tap a zone to see its inventory with stock status badges.</p>
-        <div class="cs-callout">
-          <p>It was built to make the case to leadership, not for engineering handoff.</p>
+      <section class="block">
+        <h2>Phase 3: Pitching a mobile app</h2>
+        <p>My manager then asked for a mobile app concept to pitch to leadership. Associates were flipping between the map and a separate inventory document, so the prototype puts both in one place: tap a zone to see its inventory with stock status badges. It was built to make the case to leadership, not for engineering handoff.</p>
+        <div class="duo duo--auto">
+          <figure>
+            <a class="thumb" href="../images/Iphone Mockups with lines.png" target="_blank" rel="noopener" aria-label="Open Mobile app prototype showing live inventory for each zone full size">
+              <img src="../images/Iphone Mockups with lines.png" alt="Mobile app prototype showing live inventory for each zone" />
+            </a>
+            <figcaption class="cap"><span class="label">Mobile prototype</span></figcaption>
+          </figure>
+          <figure>
+            <a class="thumb" href="../images/Component-breakdown.png" target="_blank" rel="noopener" aria-label="Open Component breakdown showing the modular layout system full size">
+              <img src="../images/Component-breakdown.png" alt="Component breakdown showing the modular layout system" />
+            </a>
+            <figcaption class="cap"><span class="label">Modular components for any data length</span></figcaption>
+          </figure>
         </div>
-        <figure class="cs-full-img" style="margin-top: 32px;">
-          <img src="../images/Iphone Mockups with lines.png" alt="Mobile app prototype showing live inventory per zone" />
-          <figcaption>Mobile prototype with live inventory for each zone.</figcaption>
-        </figure>
-        <p style="margin-top: 32px;">I used modular layout rules so product names, quantities, and statuses of any length fit without breaking the UI.</p>
-        <figure class="cs-full-img" style="margin-top: 24px;">
-          <img src="../images/Component-breakdown.png" alt="Component breakdown showing the modular layout system" />
-          <figcaption>Component breakdown.</figcaption>
-        </figure>
-      </div>
+      </section>
 
-      <div class="cs-section fade-in">
-        <div class="cs-section-label">Outcome & impact</div>
-        <h2>A stopgap that became the standard</h2>
+      <section class="block">
+        <h2>Outcome</h2>
         <p>What started as a stopgap became the main way the team navigated and executed in the store.</p>
-        <div class="cs-stat-row" style="margin: 32px 0;">
-          <div class="cs-stat">
-            <div class="cs-stat-num">28</div>
-            <div class="cs-stat-label">Maps</div>
-          </div>
-          <div class="cs-stat">
-            <div class="cs-stat-num">26</div>
-            <div class="cs-stat-label">Departments</div>
-          </div>
-          <div class="cs-stat">
-            <div class="cs-stat-num">1,200+</div>
-            <div class="cs-stat-label">Placements verified and executed</div>
-          </div>
-          <div class="cs-stat">
-            <div class="cs-stat-num">100s</div>
-            <div class="cs-stat-label">Of employees using it as their primary tool</div>
-          </div>
+        <div class="stats">
+          <div><strong>28</strong><span>Maps</span></div>
+          <div><strong>26</strong><span>Departments</span></div>
+          <div><strong>1,200+</strong><span>Placements verified and executed</span></div>
+          <div><strong>100s</strong><span>Of employees using it as their primary tool</span></div>
         </div>
-      </div>
+      </section>
 
-      <div class="cs-section fade-in">
-        <div class="cs-section-label">Retrospective</div>
+      <section class="block">
         <h2>What I'd do differently</h2>
         <p>I'd agree on the final tool with leadership before building anything. Some design fidelity was lost moving from InDesign to Slides under launch pressure. I'd also run a short, structured research session, like a few hours shadowing associates, instead of relying on what I happened to notice.</p>
-      </div>
-
-      <div style="padding: 40px 0 16px;" class="fade-in">
-        <a href="ssm-part2.html" class="cs-next" style="border-top:none; border-bottom: 1px solid var(--border); padding-bottom: 16px; margin-bottom: 16px;">
-          <div>
-            <div class="cs-next-label">← Previous</div>
-            <div class="cs-next-title">Constant Contact Sales Repository: 2026 Redesign</div>
-          </div>
-          <span class="cs-next-arrow">←</span>
-        </a>
-        <a href="monthly-marketing-newsletter.html" class="cs-next">
-          <div>
-            <div class="cs-next-label">Next project</div>
-            <div class="cs-next-title">Constant Contact: Monthly Marketing & Holiday Planning</div>
-          </div>
-          <span class="cs-next-arrow">→</span>
-        </a>
-      </div>
+      </section>
     </div>
-  </div>
 
-  <footer class="footer">
-    <div class="container">
+    <div class="wrap back">
+      <a href="../index.html#work">← All case studies</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
       <div class="footer-inner">
         <div class="footer-brand">
-          <div class="nav-brand">Ricky <span style="color:var(--orange)">Castillo</span></div>
-          <p>Visual & UX Designer based in Burnaby, BC.</p>
+          <span class="brand-name">Ricky Castillo</span>
+          <p>Visual &amp; UX Designer based in Burnaby, BC. Open to remote and Vancouver roles.</p>
         </div>
         <div class="footer-col">
-          <h4>Work</h4>
+          <h3>Work</h3>
           <a href="ssm-part1.html">Sales Repository — Part 1</a>
           <a href="ssm-part2.html">Sales Repository — Part 2 ✦</a>
           <a href="wayfair.html">Wayfair</a>
@@ -226,20 +391,31 @@
           <a href="edge-of-eternity.html">Edge of Eternity</a>
         </div>
         <div class="footer-col">
-          <h4>Connect</h4>
+          <h3>Connect</h3>
           <a href="about.html">About</a>
           <a href="contact.html">Contact</a>
-          <a href="https://www.linkedin.com/in/rickycastillo1" target="_blank">LinkedIn ↗</a>
+          <a href="https://www.linkedin.com/in/rickycastillo1" target="_blank" rel="noopener">LinkedIn ↗</a>
           <a href="../links/Ricky_Castillo_Visual_UX_Designer_Resume.pdf" target="_blank" download>Resume ↗</a>
         </div>
       </div>
       <div class="footer-bottom">
         <p>© 2026 Ricky Castillo.</p>
-        <p style="color:var(--text-dim); font-size:11px;">Burnaby, BC · Available for remote work</p>
+        <p>Burnaby, BC · Available for remote work</p>
       </div>
     </div>
   </footer>
-  <script src="../js/main.js"></script>
-  <script src="../js/lightbox.js"></script>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('menu-btn');
+      var nav = document.getElementById('site-nav');
+      if (!btn || !nav) return;
+      btn.addEventListener('click', function () {
+        var open = nav.classList.toggle('open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      });
+    })();
+  </script>
 </body>
 </html>
